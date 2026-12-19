@@ -33,6 +33,8 @@ July 2025 - University of Technology Sydney, Department of Economics
 March 2025 - Universitat de Barcelona, Department of Economics / Universidad Autonoma de Madrid, Department of Economics
 
 ## Recent and Upcoming Conference Presentations
+January 2027 - LSE Economic History Workshop, London
+
 June 2026 - ESPE Helsinky
 
 May 2026 - Ridge Forum Barbados
