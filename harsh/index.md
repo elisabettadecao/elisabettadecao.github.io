@@ -24,14 +24,12 @@ The project focuses on Europe and sub-Saharan Africa, combining highly disaggreg
 
 ### Team
 * Elisabetta De Cao – Principal Investigator
-* Pablo Álvarez-Aragón – Post-doc Research Fellow
-* Luca Bagnato – Post-doc Research Fellow
-* Mathilde Lesueur – Post-doc Research Fellow
-* Teresa Luca – Pre-doctoral Research Fellow
-* Noémie Pottier – Pre-doctoral Research Fellow
-* Ayisha Awol Tanko – PhD Candidate
+* [Pablo Álvarez-Aragón](https://www.pabloalvarezaragon.com/) – Post-doc Research Fellow
+* [Luca Bagnato](https://lucabagnato.github.io/) – Post-doc Research Fellow
+* [Mathilde Lesueur](https://mathilde-lesueur.github.io/) – Post-doc Research Fellow
+* [Noémie Pottier](https://www.linkedin.com/in/no%C3%A9mie-pottier-7b29b5244) – Pre-doctoral Research Fellow
+* [Ayisha Awol Tanko](https://it.linkedin.com/in/ayisha-awol-tanko-628a2616a) – PhD Candidate
 * Dandan Shen – PhD Candidate
-* Giulia De Caro – Research Assistant
 * Simone Napolitano – Project Manager
 
 ### Research
