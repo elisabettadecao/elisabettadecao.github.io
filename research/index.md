@@ -9,7 +9,7 @@ header:
 ## Working papers
 * "Vulnerability to Automation: Genetic Evidence on Workers' Heterogeneity and Displacement" with Massimo Anelli, Pietro Biroli, Silvia Mendolia, and Yannick Reichlin. August 2026. **R&R PNAS** [_Draft available upon request_]
   
-* ["Tracing the Genetic Footprints of the UK National Health Service"](https://www.ifo.de/en/cesifo/publications/2026/working-paper/tracing-genetic-footprints-uk-national-health-service) with Nicolau Martin-Bassols, Pietro Biroli, Massimo Anelli, Stephanie von Hinke, and Silvia Mendolia. January 2026. [_Submitted_]
+* ["Tracing the Genetic Footprints of the UK National Health Service"](https://www.ifo.de/en/cesifo/publications/2026/working-paper/tracing-genetic-footprints-uk-national-health-service) with Nicolau Martin-Bassols, Pietro Biroli, Massimo Anelli, Stephanie von Hinke, and Silvia Mendolia. January 2026. _Submitted_
 
 * ["Global Levels and Trends in Child Discipline: Evidence from 88 Countries, 2005-2023"](https://www.medrxiv.org/content/10.64898/2026.02.13.26346262v1) with John Egyir, Katherina Thomas, Elisabetta Aurino. February 2026. **R&R BMJ Global Health**
   
@@ -21,7 +21,7 @@ header:
   - Previous version: "Child Maltreatment, Unemployment, and Safety Nets". January 2020. SSRN Working Paper Series, No. 3543987.
   - Media coverage: [RES 2019](https://www.res.org.uk/resources-page/when-unemployment-leads-to-maltreatment-of-children-new-evidence-from-the-united-states.html), [ITV](http://www.itv.com/news/meridian/update/2017-11-03/oxford-university-finds-unemployment-a-factor-of-child-neglect/), [International Business Times](http://www.ibtimes.co.uk/there-direct-link-between-rises-child-abuse-mass-unemployment-1645687), [Oxford University News](http://www.ox.ac.uk/news/2017-11-02-child-neglect-linked-parental-unemployment).
 
-* "Public Health Insurance Slows Epigenetic Aging in Children" with Nicolau Martin-Bassols, Pietro Biroli, and Lauren L. Schmitz. [_Submitted_]
+* "Public Health Insurance Slows Epigenetic Aging in Children" with Nicolau Martin-Bassols, Pietro Biroli, and Lauren L. Schmitz. _Submitted_
 
 
 
