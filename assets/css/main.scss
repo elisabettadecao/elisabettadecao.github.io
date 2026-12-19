@@ -12,3 +12,14 @@ html {
   @include breakpoint($large) { font-size: 17px; }
   @include breakpoint($x-large) { font-size: 18px; }
 }
+
+/* Larger profile photo (theme default: 110px desktop, 36px mobile) */
+.author__avatar {
+  width: 80px;
+  height: 80px;
+  @include breakpoint($large) { width: auto; height: auto; }
+  img {
+    max-width: 200px;
+    width: 100%;
+  }
+}
