@@ -5,3 +5,10 @@
 @charset "utf-8";
 
 @import "minimal-mistakes";
+/* Slightly smaller base font (theme default: 16/18/20/22px) */
+html {
+  font-size: 15px;
+  @include breakpoint($medium) { font-size: 16px; }
+  @include breakpoint($large) { font-size: 17px; }
+  @include breakpoint($x-large) { font-size: 18px; }
+}

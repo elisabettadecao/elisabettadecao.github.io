@@ -5,13 +5,15 @@ main:
 
 - title: Research
   url: /research/
-  
-#- title: Publications
-#  url: /docs/
+
+- title: Publications
+  url: /publications/
+
+- title: ERC HARSH
+  url: /harsh/
 
 - title: Teaching
   url: /teaching/
-  
+
 - title: News/Events
   url: /news/
-
