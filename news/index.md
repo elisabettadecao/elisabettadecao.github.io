@@ -16,6 +16,8 @@ STICERD Research Grant, August 2021 - July 2022 (£4,965)
 Co-I BA/Leverhulme Small Research Grant, January 2019 - April 2022 (£9,978.40)
 
 ## Recent and Upcoming Invited Seminars
+February 2027 - University of Pavia, Department of Economics / Université libre de Bruxelles, DULBEA-ECARES Seminar / ifo Institute Munich, Visiting Scholar
+
 June 2026 - Keynote EAPS Child and Adolescent Working Group, EPC Bologna 
 
 March 2026 - Paris-Dauphine, LEDa-DIAL
