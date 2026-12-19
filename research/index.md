@@ -9,7 +9,7 @@ header:
 ## Working papers
 * "Vulnerability to Automation: Genetic Evidence on Workers' Heterogeneity and Displacement" with Massimo Anelli, Pietro Biroli, Silvia Mendolia, and Yannick Reichlin. August 2026. **R&R PNAS** [_Draft available upon request_]
   
-* ["Tracing the Genetic Footprints of the UK National Health Service"](https://www.ifo.de/en/cesifo/publications/2026/working-paper/tracing-genetic-footprints-uk-national-health-service) with Nicolau Martin-Bassols, Pietro Biroli, Massimo Anelli, Stephanie von Hinke, and Silvia Mendolia. January 2026. _Under review_
+* ["Tracing the Genetic Footprints of the UK National Health Service"](https://www.ifo.de/en/cesifo/publications/2026/working-paper/tracing-genetic-footprints-uk-national-health-service) with Nicolau Martin-Bassols, Pietro Biroli, Massimo Anelli, Stephanie von Hinke, and Silvia Mendolia. January 2026. [_Submitted_]
 
 * ["Global Levels and Trends in Child Discipline: Evidence from 88 Countries, 2005-2023"](https://www.medrxiv.org/content/10.64898/2026.02.13.26346262v1) with John Egyir, Katherina Thomas, Elisabetta Aurino. February 2026. **R&R BMJ Global Health**
   
